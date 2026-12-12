@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #25243a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #29234d;
+}
+
+header p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.form-section,
+.table-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    min-width: 0;
+    font-size: 14px;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #6856d9;
+}
+
+button {
+    background: #6856d9;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #4938b7;
+}
+
+.cancel-btn {
+    background: #8a8a9a;
+}
+
+.cancel-btn:hover {
+    background: #6f6f7e;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.controls input {
+    flex: 1;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #f0edff;
+    color: #5140b6;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #faf9ff;
+}
+
+.edit-btn {
+    background: #248b66;
+    margin-right: 5px;
+    padding: 8px 14px;
+}
+
+.edit-btn:hover {
+    background: #1b6e50;
+}
+
+.delete-btn {
+    background: #d94b57;
+    padding: 8px 14px;
+}
+
+.delete-btn:hover {
+    background: #b93a45;
+}
+
+@media (max-width: 750px) {
+    form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+}
